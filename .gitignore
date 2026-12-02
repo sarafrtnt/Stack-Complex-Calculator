@@ -1,0 +1,27 @@
+# Maven build outputs
+/target/
+*.class
+
+# IDE-specific local files
+/nbproject/private/
+/.idea/
+/.vscode/
+*.iml
+/.classpath
+/.project
+/.settings/
+
+# JVM and runtime logs
+hs_err_pid*.log
+replay_pid*.log
+*.log
+
+# Environment and operating system files
+.env
+.env.*
+!.env.example
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+/screenshots/

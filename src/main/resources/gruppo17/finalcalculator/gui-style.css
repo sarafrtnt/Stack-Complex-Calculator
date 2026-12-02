@@ -1,0 +1,260 @@
+.letterKey
+{
+    -fx-background-color:#9c9c9ca9;
+    -fx-border-color:#777777;
+    -fx-border-width:.5;
+    -fx-border-radius:5;
+}
+
+.letterKey:hover
+{
+    -fx-background-color:#ad7550a9;
+    -fx-border-color:#777777;
+    -fx-border-radius:5;
+}
+
+.letterKey:pressed
+{
+    -fx-background-color:#8d5a38a9;
+    -fx-border-color:#d36455;
+    -fx-border-radius:5;
+}
+
+.numKey
+{
+    -fx-background-color:#9c9c9ca9;
+    -fx-border-color:#777777;
+    -fx-border-width:.5;
+    -fx-border-radius:5;
+}
+
+.numKey:hover
+{
+    -fx-background-color:#ad7550a9;
+    -fx-border-color:#777777;
+    -fx-border-radius:5;
+}
+
+.numKey:pressed
+{
+    -fx-background-color:#8d5a38a9;
+    -fx-border-color:#d36455;
+    -fx-border-radius:5;
+}
+.sqrtKey{
+     -fx-background-color:#9c9c9ca9;
+    -fx-border-color:#777777;
+    -fx-border-width:.5;
+    -fx-border-radius:5;
+}
+
+.sqrtKey:hover
+{
+    -fx-background-color:#ad7550a9;
+    -fx-border-color:#777777;
+    -fx-border-radius:5;
+}
+
+.sqrtKey:pressed
+{
+    -fx-background-color:#8d5a38a9;
+    -fx-border-color:#d36455;
+    -fx-border-radius:5;
+} 
+
+.opKey
+{
+    -fx-background-color:rgb(255, 138, 0);
+    -fx-border-color:#777777;
+    -fx-border-width:.5;
+    -fx-border-radius:5;
+}
+
+.opKey:hover
+{
+    -fx-background-color:#ad7550a9;
+    -fx-border-color:#777777;
+    -fx-border-radius:5;
+}
+
+.opKey:pressed
+{
+    -fx-background-color:#8d5a38a9;
+    -fx-border-color:#d36455;
+    -fx-border-radius:5;
+}
+
+.enterKey
+{
+    -fx-background-color:rgb(255, 138, 0);
+    -fx-border-color:#777777;
+    -fx-border-width:.5;
+    -fx-border-radius:5;
+}
+
+.enterKey:hover
+{
+    -fx-background-color:#ad7550a9;
+    -fx-border-color:#777777;
+    -fx-border-radius:5;
+}
+
+.enterKey:pressed
+{
+    -fx-background-color:#8d5a38a9;
+    -fx-border-color:#d36455;
+    -fx-border-radius:5;
+}
+ 
+
+.clearKey
+{
+    -fx-background-color:#9c9c9ca9;
+    -fx-border-color:#777777;
+    -fx-border-width:.5;
+    -fx-border-radius:5;
+}
+
+.clearKey:hover
+{
+    -fx-background-color:#ad7550a9;
+    -fx-border-color:#777777;
+    -fx-border-radius:5;
+}
+
+.clearKey:pressed
+{
+    -fx-background-color:#83202098;
+    -fx-border-color:#d36455;
+    -fx-border-radius:5;
+}
+
+.convertKey
+{
+    -fx-background-color:#c9c88aa8;
+    -fx-border-color:#777777;
+    -fx-border-width:.5;
+    -fx-border-radius:5;
+}
+
+.convertKey:hover
+{
+    -fx-background-color:#a1a175a8;
+    -fx-border-color:#777777;
+    -fx-border-radius:5;
+}
+
+.convertKey:pressed
+{
+    -fx-background-color:#888856a8;
+    -fx-border-color:#d36455;
+    -fx-border-radius:5;
+}
+
+.stackKey
+{ 
+    -fx-background-color:#9c9c9ca9;
+    -fx-border-color:#777777;
+    -fx-border-width:.5;
+    -fx-border-radius:5;
+}
+
+.stackKey:hover
+{
+    -fx-background-color:#ad7550a9;
+    -fx-border-color:#777777;
+    -fx-border-radius:5;
+}
+
+.stackKey:pressed
+{
+    -fx-background-color:#855636a9;
+    -fx-border-color:#d36455;
+    -fx-border-radius:5;
+}
+.offKey
+{ 
+     -fx-background-color:#9c9c9ca9;
+    -fx-border-color:#777777;
+    -fx-border-width:.5;
+    -fx-border-radius:5;
+}
+
+.offKey:hover
+{
+    -fx-background-color:#ad7550a9;
+    -fx-border-color:#777777;
+    -fx-border-radius:5;
+}
+
+.offKey:pressed
+{
+    -fx-background-color:#855636a9;
+    -fx-border-color:#d36455;
+    -fx-border-radius:5;
+}
+.abcKey
+{ 
+    -fx-background-color:#9c9c9ca9;
+    -fx-border-color:#777777;
+    -fx-border-width:.5;
+    -fx-border-radius:5;
+}
+
+.abcKey:hover
+{
+    -fx-background-color:#ad7550a9;
+    -fx-border-color:#777777;
+    -fx-border-radius:5;
+}
+
+.abcKey:pressed
+{
+    -fx-background-color:#855636a9;
+    -fx-border-color:#d36455;
+    -fx-border-radius:5;
+}
+
+.negateKey
+{
+    -fx-background-color:#9c9c9ca9;
+    -fx-border-color:#777777;
+    -fx-border-width:.5;
+    -fx-border-radius:5;
+}
+.negateKey:hover
+{
+    -fx-background-color:#ad7550a9;
+    -fx-border-color:#777777;
+    -fx-border-radius:5;
+}
+
+.negateKey:pressed
+{
+    -fx-background-color:#8d5a38a9;
+    -fx-border-color:#d36455;
+    -fx-border-radius:5;
+}
+.solveKey
+{
+   -fx-background-color:#9c9c9ca9;
+    -fx-border-color:#777777;
+    -fx-border-width:.5;
+    -fx-border-radius:5;
+}
+
+.solveKey:hover
+{
+    -fx-background-color:#ad7550a9;
+    -fx-border-color:#777777;
+    -fx-border-radius:5;
+}
+
+.solveKey:pressed
+{
+    -fx-background-color:#8d5a38a9;
+    -fx-border-color:#d36455;
+    -fx-border-radius:5;
+}
+ 
+

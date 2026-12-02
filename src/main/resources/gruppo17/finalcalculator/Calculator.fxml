@@ -1,0 +1,349 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import java.lang.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.image.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.Pane?>
+<?import javafx.scene.text.Font?>
+
+<Pane fx:id="Pane" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" onKeyPressed="#keyPress" prefHeight="377.0" prefWidth="488.0" xmlns="http://javafx.com/javafx/8" xmlns:fx="http://javafx.com/fxml/1" fx:controller="gruppo17.finalcalculator.CalculatorController">
+   <children>
+      <ImageView fx:id="img" fitHeight="600.0" fitWidth="800.0" pickOnBounds="true" preserveRatio="true" />
+  <Label fx:id="lblInputDisplay" alignment="CENTER_RIGHT" layoutX="392.0" layoutY="75.0" prefHeight="35.0" prefWidth="167.0" text="" textOverrun="LEADING_ELLIPSIS">
+         <font>
+            <Font name="3270-Medium" size="24.0" />
+         </font></Label>
+
+ <Label fx:id="lblInput1" alignment="CENTER_RIGHT" layoutX="113.0" layoutY="52.0" prefHeight="35.0" prefWidth="120.0" textOverrun="LEADING_ELLIPSIS">
+         <font>
+            <Font name="3270-Medium" size="18.0" />
+         </font></Label>
+      <Label fx:id="lblInput2" alignment="CENTER_RIGHT" layoutX="113.0" layoutY="95.0" prefHeight="35.0" prefWidth="120.0" textOverrun="LEADING_ELLIPSIS">
+         <font>
+            <Font name="3270-Medium" size="18.0" />
+         </font></Label>
+      <Label fx:id="lblInput3" alignment="CENTER_RIGHT" layoutX="113.0" layoutY="130.0" prefHeight="35.0" prefWidth="120.0" textOverrun="LEADING_ELLIPSIS">
+         <font>
+            <Font name="3270-Medium" size="18.0" />
+         </font></Label>
+         <Label fx:id="lblInput4" alignment="CENTER_RIGHT" layoutX="113.0" layoutY="171.0" prefHeight="35.0" prefWidth="120.0" textOverrun="LEADING_ELLIPSIS">
+         <font>
+            <Font name="3270-Medium" size="18.0" />
+         </font></Label>
+         <Label fx:id="lblInput5" alignment="CENTER_RIGHT" layoutX="113.0" layoutY="216.0" prefHeight="35.0" prefWidth="120.0" textOverrun="LEADING_ELLIPSIS">
+         <font>
+            <Font name="3270-Medium" size="18.0" />
+         </font></Label>
+         <Label fx:id="lblInput6" alignment="CENTER_RIGHT" layoutX="113.0" layoutY="256.0" prefHeight="35.0" prefWidth="120.0" textOverrun="LEADING_ELLIPSIS">
+         <font>
+            <Font name="3270-Medium" size="18.0" />
+         </font></Label>
+         <Label fx:id="lblInput7" alignment="CENTER_RIGHT" layoutX="113.0" layoutY="294.0" prefHeight="35.0" prefWidth="120.0" textOverrun="LEADING_ELLIPSIS">
+         <font>
+            <Font name="3270-Medium" size="18.0" />
+         </font></Label>
+         <Label fx:id="lblInput8" alignment="CENTER_RIGHT" layoutX="113.0" layoutY="335.0" prefHeight="35.0" prefWidth="120.0" textOverrun="LEADING_ELLIPSIS">
+         <font>
+            <Font name="3270-Medium" size="18.0" />
+         </font></Label>
+         <Label fx:id="lblInput9" alignment="CENTER_RIGHT" layoutX="113.0" layoutY="377.0" prefHeight="35.0" prefWidth="120.0" textOverrun="LEADING_ELLIPSIS">
+         <font>
+            <Font name="3270-Medium" size="18.0" />
+         </font></Label>
+         <Label fx:id="lblInput10" alignment="CENTER_RIGHT" layoutX="113.0" layoutY="414.0" prefHeight="35.0" prefWidth="120.0" textOverrun="LEADING_ELLIPSIS">
+         <font>
+            <Font name="3270-Medium" size="18.0" />
+         </font></Label>
+         <Label fx:id="lblInput11" alignment="CENTER_RIGHT" layoutX="113.0" layoutY="455.0" prefHeight="35.0" prefWidth="120.0" textOverrun="LEADING_ELLIPSIS">
+         <font>
+            <Font name="3270-Medium" size="18.0" />
+         </font></Label>
+         <Label fx:id="lblInput12" alignment="CENTER_RIGHT" layoutX="113.0" layoutY="496.0" prefHeight="35.0" prefWidth="120.0" textOverrun="LEADING_ELLIPSIS">
+         <font>
+            <Font name="3270-Medium" size="18.0" />
+         </font></Label>
+      <Label fx:id="lblError" alignment="CENTER_RIGHT" layoutX="281.0" layoutY="109.0" prefHeight="37.0" prefWidth="278.0" textFill="#8d0000">
+         <font>
+            <Font size="12.0" />
+         </font></Label>
+<Pane fx:id="Pane1" layoutY="3.0">
+   <children>
+         <Button fx:id="btnEnter" layoutX="453.0" layoutY="138.0" mnemonicParsing="false" onAction="#handleEnter" prefHeight="47.0" prefWidth="108.0" styleClass="enterKey" stylesheets="@gui-style.css" text="enter" textAlignment="CENTER" wrapText="true">   
+             <font>
+               <Font size="20.0" />
+            </font>
+         </Button>
+         <Button fx:id="btnDel" layoutX="520" layoutY="200" mnemonicParsing="false" onAction="#handleDel" prefHeight="31.0" prefWidth="59.0" styleClass="stackKey" stylesheets="@gui-style.css" text="DEL" />
+         <Button fx:id="btnC" layoutX="450" layoutY="200" mnemonicParsing="false" onAction="#handleC" prefHeight="31.0" prefWidth="59.0" styleClass="stackKey" stylesheets="@gui-style.css" text="C" />
+         <Button fx:id="btnX" layoutX="380" layoutY="200" mnemonicParsing="false" onAction="#handleX" prefHeight="31.0" prefWidth="59.0" styleClass="stackKey" stylesheets="@gui-style.css" text="x">
+               <font>
+                  <Font size="15.0" />
+               </font></Button>
+         <Button fx:id="btnMax" layoutX="380" layoutY="240" mnemonicParsing="false" onAction="#handleMax" prefHeight="31.0" prefWidth="59.0" styleClass="stackKey" stylesheets="@gui-style.css" text="&gt;" />
+         <Button fx:id="btnDot" layoutX="310" layoutY="200" mnemonicParsing="false" onAction="#handleDot" prefHeight="31.0" prefWidth="59.0" styleClass="stackKey" stylesheets="@gui-style.css" text=".">
+               <font>
+                  <Font size="16.0" />
+               </font></Button>
+         <Button fx:id="btnLess" layoutX="310.0" layoutY="241.0" mnemonicParsing="false" onAction="#handleLess" prefHeight="27.0" prefWidth="59.0" styleClass="solveKey" stylesheets="@gui-style.css" text="&lt;">
+            <font>
+               <Font size="15.0" />
+            </font>
+         </Button>
+         <Button fx:id="btnSqrt" layoutX="520" layoutY="240.0" mnemonicParsing="false" onAction="#handleSqrt" prefHeight="27.0" prefWidth="59.0" styleClass="sqrtKey" stylesheets="@gui-style.css" text="√">
+            <font>
+               <Font size="15.0" />
+            </font>
+         </Button> 
+         <Button fx:id="btnDivide" layoutX="509.0" layoutY="389.0" mnemonicParsing="false" onAction="#handleDivide" prefHeight="35.0" prefWidth="59.0" styleClass="opKey" stylesheets="@gui-style.css" text="/">
+            <font>
+               <Font size="15.0" />
+            </font>
+            </Button>
+             <Button fx:id="btnNegate" layoutX="450" layoutY="240" mnemonicParsing="false" onAction="#handleNegate" prefHeight="27" prefWidth="59.0" styleClass="negateKey" stylesheets="@gui-style.css" text="+-" textOverrun="CLIP">
+            <font>
+               <Font size="15.0" />
+            </font>
+         </Button>
+         <Button fx:id="btnOff" layoutX="249.0" layoutY="200" mnemonicParsing="false" onAction="#handleOff" prefHeight="31.0" prefWidth="50.0" styleClass="offKey" stylesheets="@gui-style.css" text="OFF">
+            <font>
+               <Font size="15.0" />
+            </font>
+         </Button>
+         <Button fx:id="btnAbc" layoutX="249.0" layoutY="240" mnemonicParsing="false" onAction="#handleAbc" prefHeight="31.0" prefWidth="50.0" styleClass="abcKey" stylesheets="@gui-style.css" text="ABC">
+            <font>
+               <Font size="14.0" />
+            </font>
+         </Button>
+        
+         <Button fx:id="btnMultiply" layoutX="509.0" layoutY="431.0" mnemonicParsing="false" onAction="#handleMultiply" prefHeight="35.0" prefWidth="59.0" styleClass="opKey" stylesheets="@gui-style.css" text="*">
+            <font>
+               <Font size="15.0" />
+            </font>
+            </Button>
+         <Button fx:id="btnSubtract" layoutX="509.0" layoutY="346.0" mnemonicParsing="false" onAction="#handleSubtract" prefHeight="35.0" prefWidth="59.0" styleClass="opKey" stylesheets="@gui-style.css" text="-">
+            <font>
+               <Font size="15.0" />
+            </font>
+            </Button>
+             <Button fx:id="btnAdd" layoutX="509.0" layoutY="305.0" mnemonicParsing="false" onAction="#handleAdd" prefHeight="35.0" prefWidth="59.0" styleClass="opKey" stylesheets="@gui-style.css" text="+">
+            <font>
+               <Font size="15.0" />
+            </font>
+            </Button>
+         <Button fx:id="btnNine" layoutX="430.0" layoutY="305.0" mnemonicParsing="false" onAction="#handleNine" prefHeight="47.0" prefWidth="59.0" styleClass="numKey" stylesheets="@gui-style.css" text="9">
+            <font>
+               <Font size="20.0" />
+            </font>
+         </Button>
+         <Button fx:id="btnEight" layoutX="351.0" layoutY="305.0" mnemonicParsing="false" onAction="#handleEight" prefHeight="47.0" prefWidth="59.0" styleClass="numKey" stylesheets="@gui-style.css" text="8">
+            <font>
+               <Font size="20.0" />
+            </font>
+         </Button>
+         <Button fx:id="btnSeven" layoutX="270.0" layoutY="305.0" mnemonicParsing="false" onAction="#handleSeven" prefHeight="47.0" prefWidth="59.0" styleClass="numKey" stylesheets="@gui-style.css" text="7">
+            <font>
+               <Font size="20.0" />
+            </font>
+         </Button>
+         <Button fx:id="btnSix" layoutX="430.0" layoutY="365.0" mnemonicParsing="false" onAction="#handleSix" prefHeight="47.0" prefWidth="59.0" styleClass="numKey" stylesheets="@gui-style.css" text="6">
+            <font>
+               <Font size="20.0" />
+            </font>
+         </Button>
+         <Button fx:id="btnFive" layoutX="351.0" layoutY="365.0" mnemonicParsing="false" onAction="#handleFive" prefHeight="47.0" prefWidth="59.0" styleClass="numKey" stylesheets="@gui-style.css" text="5">
+            <font>
+               <Font size="20.0" />
+            </font>
+         </Button>
+         <Button fx:id="btnFour" layoutX="270.0" layoutY="365.0" mnemonicParsing="false" onAction="#handleFour" prefHeight="47.0" prefWidth="59.0" styleClass="numKey" stylesheets="@gui-style.css" text="4">
+            <font>
+               <Font size="20.0" />
+            </font>
+         </Button>
+         <Button fx:id="btnThree" layoutX="430.0" layoutY="425.0" mnemonicParsing="false" onAction="#handleThree" prefHeight="47.0" prefWidth="59.0" styleClass="numKey" stylesheets="@gui-style.css" text="3">
+            <font>
+               <Font size="20.0" />
+            </font>
+         </Button>
+         <Button fx:id="btnTwo" layoutX="351.0" layoutY="425.0" mnemonicParsing="false" onAction="#handleTwo" prefHeight="47.0" prefWidth="59.0" styleClass="numKey" stylesheets="@gui-style.css" text="2">
+            <font>
+               <Font size="20.0" />
+            </font>
+         </Button>
+         <Button fx:id="btnOne" layoutX="270.0" layoutY="425.0" mnemonicParsing="false" onAction="#handleOne" prefHeight="47.0" prefWidth="59.0" styleClass="numKey" stylesheets="@gui-style.css" text="1">
+            <font>
+               <Font size="20.0" />
+            </font>
+         </Button>
+         <Button fx:id="btnZero" layoutX="351.0" layoutY="484.0" mnemonicParsing="false" onAction="#handleZero" prefHeight="47.0" prefWidth="59.0" styleClass="numKey" stylesheets="@gui-style.css" text="0" textOverrun="CLIP">
+            <font>
+               <Font size="20.0" />
+            </font>
+            </Button>
+         
+          <Button fx:id="btnSolve" layoutX="427.0" layoutY="484.0" mnemonicParsing="false" onAction="#handleSolve" prefHeight="47.0" prefWidth="139.0" styleClass="solveKey" stylesheets="@gui-style.css" text="=">
+            <font>
+               <Font size="20.0" />
+            </font>
+         </Button>
+         <Button fx:id="btnJ" layoutX="270.0" layoutY="484.0" mnemonicParsing="false" onAction="#handleJ" prefHeight="47.0" prefWidth="59.0" styleClass="numKey" stylesheets="@gui-style.css" text="j" textOverrun="CLIP">
+            <font>
+               <Font size="20.0" />
+            </font>
+            </Button>
+   </children>
+</Pane>
+<Pane fx:id="Pane2" layoutX="0.0" layoutY="0.0" visible="false">
+   <children>
+       <Button fx:id="Enter" layoutX="455.0" layoutY="141.0" mnemonicParsing="false" onAction="#handleEnter" prefHeight="47.0" prefWidth="108.0" styleClass="enterKey" stylesheets="@gui-style.css" text="enter">
+            <font>
+               <Font size="20.0" />
+            </font>
+         </Button>
+         <Button fx:id="btnDrop" layoutX="249.0" layoutY="200" mnemonicParsing="false" onAction="#handleDrop" prefHeight="33.0" prefWidth="55.0" styleClass="offKey" stylesheets="@gui-style.css" text="DROP">
+            <font>
+               <Font size="12.0" />
+            </font>
+         </Button>
+         <Button fx:id="btnOver" layoutX="450" layoutY="200" mnemonicParsing="false" onAction="#handleOver" prefHeight="33.0" prefWidth="55.0" styleClass="stackKey" stylesheets="@gui-style.css" text="OVER">
+             <font>
+               <Font size="12.0" />
+            </font>
+         </Button>
+          <Button fx:id="btnDup" layoutX="380" layoutY="200" mnemonicParsing="false" onAction="#handleDup" prefHeight="33.0" prefWidth="55.0" styleClass="stackKey" stylesheets="@gui-style.css" text="DUP">
+              <font>
+               <Font size="12.0" />
+            </font>
+           </Button>
+           <Button fx:id="Swap" layoutX="315" layoutY="200" mnemonicParsing="false" onAction="#handleSwap" prefHeight="33.0" prefWidth="55.0" styleClass="stackKey" stylesheets="@gui-style.css" text="SWAP">
+                <font>
+               <Font size="12.0" />
+            </font>
+           </Button>
+         <Button fx:id="Del" layoutX="520" layoutY="200" mnemonicParsing="false" onAction="#handleDel" prefHeight="33.0" prefWidth="55.0" styleClass="stackKey" stylesheets="@gui-style.css" text="DEL" />
+         <Button fx:id="Max" layoutX="380" layoutY="240" mnemonicParsing="false" onAction="#handleMax" prefHeight="33.0" prefWidth="55.0" styleClass="stackKey" stylesheets="@gui-style.css" text="&gt;" />
+         <Button fx:id="Less" layoutX="315" layoutY="240" mnemonicParsing="false" onAction="#handleLess" prefHeight="33.0" prefWidth="55.0" styleClass="solveKey" stylesheets="@gui-style.css" text="&lt;">
+            <font>
+               <Font size="15.0" />
+            </font>
+         </Button>
+         <Button fx:id="btnNumber" layoutX="249.0" layoutY="240" mnemonicParsing="false" onAction="#handleNumber" prefHeight="33.0" prefWidth="55.0" styleClass="abcKey" stylesheets="@gui-style.css" text="123">
+            <font>
+               <Font size="15.0" />
+            </font>
+         </Button>
+         <Button fx:id="Sqrt" layoutX="520" layoutY="240.0" mnemonicParsing="false" onAction="#handleSqrt" prefHeight="33.0" prefWidth="55.0" styleClass="sqrtKey" stylesheets="@gui-style.css" text="√">
+            <font>
+               <Font size="15.0" />
+            </font>
+         </Button> 
+          <Button fx:id="Negate" layoutX="450" layoutY="240" mnemonicParsing="false" onAction="#handleNegate" prefHeight="33" prefWidth="55.0" styleClass="negateKey" stylesheets="@gui-style.css" text="+-">
+            <font>
+               <Font size="15.0" />
+            </font>
+         </Button>
+       <Button fx:id="Multiply" layoutX="520.0" layoutY="446.0" mnemonicParsing="false" onAction="#handleMultiply" prefHeight="35.0" prefWidth="59.0" styleClass="opKey" stylesheets="@gui-style.css" text="*">
+            <font>
+               <Font size="15.0" />
+            </font>
+            </Button>
+         <Button fx:id="Subtract" layoutX="520.0" layoutY="335.0" mnemonicParsing="false" onAction="#handleSubtract" prefHeight="35.0" prefWidth="59.0" styleClass="opKey" stylesheets="@gui-style.css" text="-">
+            <font>
+               <Font size="15.0" />
+            </font>
+            </Button>
+             <Button fx:id="Add" layoutX="520.0" layoutY="286.0" mnemonicParsing="false" onAction="#handleAdd" prefHeight="35.0" prefWidth="59.0" styleClass="opKey" stylesheets="@gui-style.css" text="+">
+            <font>
+               <Font size="15.0" />
+            </font>
+            </Button>
+              <Button fx:id="Divide" layoutX="520.0" layoutY="388.0" mnemonicParsing="false" onAction="#handleDivide" prefHeight="35.0" prefWidth="59.0" styleClass="opKey" stylesheets="@gui-style.css" text="/">
+            <font>
+               <Font size="15.0" />
+            </font>
+            </Button>
+             <Button fx:id="Solve" layoutX="440.0" layoutY="495.0" mnemonicParsing="false" onAction="#handleSolve" prefHeight="20.0" prefWidth="139.0" styleClass="solveKey" stylesheets="@gui-style.css" text="=">
+            <font>
+               <Font size="20.0" />
+            </font>
+         </Button>
+         <Button fx:id="btnA" layoutX="255.0" layoutY="285.0" mnemonicParsing="false" onAction="#handleLetter" prefHeight="37.0" prefWidth="48.0" styleClass="letterKey" stylesheets="@gui-style.css" text="a">
+            <font>
+               <Font size="16.0" />
+            </font>
+         </Button>
+         <Button fx:id="btnB" layoutX="304.0" layoutY="285.0" mnemonicParsing="false" onAction="#handleLetter" prefHeight="37.0" prefWidth="48.0" styleClass="letterKey" stylesheets="@gui-style.css" text="b">
+            <font>
+               <Font size="16.0" />
+            </font>
+         </Button>
+         <Button fx:id="C" layoutX="354.0" layoutY="285.0" mnemonicParsing="false" onAction="#handleLetter" prefHeight="37.0" prefWidth="48.0" styleClass="letterKey" stylesheets="@gui-style.css" text="c">
+            <font>
+               <Font size="16.0" />
+            </font>
+         </Button>
+         <Button fx:id="btnD" layoutX="404.0" layoutY="285.0" mnemonicParsing="false" onAction="#handleLetter" prefHeight="37.0" prefWidth="48.0" styleClass="letterKey" stylesheets="@gui-style.css" text="d">
+            <font>
+               <Font size="16.0" />
+            </font>
+         </Button>
+         <Button fx:id="btnE" layoutX="454.0" layoutY="285.0" mnemonicParsing="false" onAction="#handleLetter" prefHeight="37.0" prefWidth="48.0" styleClass="letterKey" stylesheets="@gui-style.css" text="e">
+            <font>
+               <Font size="16.0" />
+            </font>
+         </Button>
+         <Button fx:id="btnF" layoutX="255.0" layoutY="326.0" mnemonicParsing="false" onAction="#handleLetter" prefHeight="37.0" prefWidth="48.0" styleClass="letterKey" stylesheets="@gui-style.css" text="f">
+            <font>
+               <Font size="16.0" />
+            </font>
+         </Button>
+         <Button fx:id="btnG" layoutX="304.0" layoutY="326.0" mnemonicParsing="false" onAction="#handleLetter" prefHeight="37.0" prefWidth="48.0" styleClass="letterKey" stylesheets="@gui-style.css" text="g">
+            <font>
+               <Font size="16.0" />
+            </font>
+         </Button>
+         <Button fx:id="btnH" layoutX="354.0" layoutY="326.0" mnemonicParsing="false" onAction="#handleLetter" prefHeight="37.0" prefWidth="48.0" styleClass="letterKey" stylesheets="@gui-style.css" text="h">
+            <font>
+               <Font size="16.0" />
+            </font>
+         </Button>
+         <Button fx:id="btnI" layoutX="404.0" layoutY="326.0" mnemonicParsing="false" onAction="#handleLetter" prefHeight="37.0" prefWidth="48.0" styleClass="letterKey" stylesheets="@gui-style.css" text="i">
+            <font>
+               <Font size="16.0" />
+            </font>
+         </Button>
+         <Button fx:id="btnK" layoutX="454.0" layoutY="326.0" mnemonicParsing="false" onAction="#handleLetter" prefHeight="37.0" prefWidth="48.0" styleClass="letterKey" stylesheets="@gui-style.css" text="k">
+            <font>
+               <Font size="16.0" />
+            </font>
+         </Button>
+         <Button fx:id="btnL" layoutX="255.0" layoutY="368.0" mnemonicParsing="false" onAction="#handleLetter" prefHeight="37.0" prefWidth="48.0" styleClass="letterKey" stylesheets="@gui-style.css" text="l">
+            <font>
+               <Font size="16.0" />
+            </font>
+         </Button>
+         <Button fx:id="btnM" layoutX="304.0" layoutY="368.0" mnemonicParsing="false" onAction="#handleLetter" prefHeight="37.0" prefWidth="48.0" styleClass="letterKey" stylesheets="@gui-style.css" text="m" />
+         <Button fx:id="btnN" layoutX="354.0" layoutY="368.0" mnemonicParsing="false" onAction="#handleLetter" prefHeight="37.0" prefWidth="48.0" styleClass="letterKey" stylesheets="@gui-style.css" text="n" />
+         <Button fx:id="btnO" layoutX="404.0" layoutY="368.0" mnemonicParsing="false" onAction="#handleLetter" prefHeight="37.0" prefWidth="48.0" styleClass="letterKey" stylesheets="@gui-style.css" text="o" />
+         <Button fx:id="btnP" layoutX="454.0" layoutY="368.0" mnemonicParsing="false" onAction="#handleLetter" prefHeight="37.0" prefWidth="48.0" styleClass="letterKey" stylesheets="@gui-style.css" text="p" />
+         <Button fx:id="btnQ" layoutX="255.0" layoutY="409.0" mnemonicParsing="false" onAction="#handleLetter" prefHeight="37.0" prefWidth="48.0" styleClass="letterKey" stylesheets="@gui-style.css" text="q" />
+         <Button fx:id="btnR" layoutX="304.0" layoutY="409.0" mnemonicParsing="false" onAction="#handleLetter" prefHeight="37.0" prefWidth="48.0" styleClass="letterKey" stylesheets="@gui-style.css" text="r" />
+         <Button fx:id="btnS" layoutX="354.0" layoutY="409.0" mnemonicParsing="false" onAction="#handleLetter" prefHeight="37.0" prefWidth="48.0" styleClass="letterKey" stylesheets="@gui-style.css" text="s" />
+         <Button fx:id="btnT" layoutX="404.0" layoutY="409.0" mnemonicParsing="false" onAction="#handleLetter" prefHeight="37.0" prefWidth="48.0" styleClass="letterKey" stylesheets="@gui-style.css" text="t" />
+         <Button fx:id="btnU" layoutX="454.0" layoutY="409.0" mnemonicParsing="false" onAction="#handleLetter" prefHeight="37.0" prefWidth="48.0" styleClass="letterKey" stylesheets="@gui-style.css" text="u" />
+         <Button fx:id="btnClear" layoutX="335.0" layoutY="499.0" mnemonicParsing="false" onAction="#handleClear" prefHeight="37.0" prefWidth="90.0" styleClass="clearKey" stylesheets="@gui-style.css" text="CLEAR" />
+         <Button fx:id="btn" layoutX="252.0" layoutY="499.0" mnemonicParsing="false" onAction="#handleLetter" prefHeight="37.0" prefWidth="69.0" styleClass="letterKey" stylesheets="@gui-style.css" text="j" />
+         <Button fx:id="btnV" layoutX="255.0" layoutY="450.0" mnemonicParsing="false" onAction="#handleLetter" prefHeight="37.0" prefWidth="48.0" styleClass="letterKey" stylesheets="@gui-style.css" text="v" />
+         <Button fx:id="btnW" layoutX="304.0" layoutY="450.0" mnemonicParsing="false" onAction="#handleLetter" prefHeight="37.0" prefWidth="48.0" styleClass="letterKey" stylesheets="@gui-style.css" text="w" />
+         <Button fx:id="X" layoutX="354.0" layoutY="450.0" mnemonicParsing="false" onAction="#handleLetter" prefHeight="37.0" prefWidth="48.0" styleClass="letterKey" stylesheets="@gui-style.css" text="x" />
+         <Button fx:id="btnY" layoutX="404.0" layoutY="450.0" mnemonicParsing="false" onAction="#handleLetter" prefHeight="37.0" prefWidth="48.0" styleClass="letterKey" stylesheets="@gui-style.css" text="y" />
+         <Button fx:id="btnZ" layoutX="454.0" layoutY="450.0" mnemonicParsing="false" onAction="#handleLetter" prefHeight="37.0" prefWidth="48.0" styleClass="letterKey" stylesheets="@gui-style.css" text="z" />
+   </children>
+</Pane>
+   </children>
+</Pane>
