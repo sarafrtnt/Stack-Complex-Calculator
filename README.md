@@ -92,7 +92,7 @@ Group 17 — Software Engineering, University of Salerno, A.Y. 2023/24.
 - Gerardo Catapano
 - Sara Fortunato
 
-This was a collaborative academic project. No individual contribution breakdown is asserted here. No new open-source license is assigned by this portfolio edition.
+This was a collaborative academic project. No individual contribution breakdown is asserted here. 
 
 ---
 
@@ -156,4 +156,4 @@ Il report storico del 16/12/2023 documenta 45 test superati, senza errori, falli
 
 Gruppo 17: Francesco Pio Gargiulo, Gerardo Catapano e Sara Fortunato.
 
-Progetto accademico di gruppo; non viene attribuito individualmente l'intero lavoro. Nessuna nuova licenza open source è stata aggiunta.
+Progetto accademico di gruppo; non viene attribuito individualmente l'intero lavoro. 
